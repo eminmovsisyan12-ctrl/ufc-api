@@ -1,0 +1,101 @@
+{
+  "fighters": [
+    {
+      "id": 1,
+      "name": "Islam Makhachev",
+      "weight_class": "Welterweight",
+      "wins": 28,
+      "losses": 1,
+      "country": "Russia"
+    },
+    {
+      "id": 2,
+      "name": "Jon Jones",
+      "weight_class": "Heavyweight",
+      "wins": 28,
+      "losses": 1,
+      "country": "USA"
+    },
+    {
+      "id": 3,
+      "name": "Alex Pereira",
+      "weight_class": "Light Heavyweight",
+      "wins": 13,
+      "losses": 3,
+      "country": "Brazil"
+    },
+    {
+      "id": 4,
+      "name": "Sean O'Malley",
+      "weight_class": "Bantamweight",
+      "wins": 18,
+      "losses": 2,
+      "country": "USA"
+    },
+    {
+      "id": 5,
+      "name": "Ilia Topuria",
+      "weight_class": "Featherweight",
+      "wins": 16,
+      "losses": 0,
+      "country": "Spain"
+    },
+    {
+      "id": 6,
+      "name": "Khamzat Chimaev",
+      "weight_class": "Middleweight",
+      "wins": 14,
+      "losses": 0,
+      "country": "UAE"
+    },
+    {
+      "id": 7,
+      "name": "Leon Edwards",
+      "weight_class": "Welterweight",
+      "wins": 22,
+      "losses": 4,
+      "country": "England"
+    },
+    {
+      "id": 8,
+      "name": "Dricus Du Plessis",
+      "weight_class": "Middleweight",
+      "wins": 22,
+      "losses": 2,
+      "country": "South Africa"
+    },
+    {
+      "id": 9,
+      "name": "Tom Aspinall",
+      "weight_class": "Heavyweight",
+      "wins": 15,
+      "losses": 3,
+      "country": "England"
+    },
+    {
+      "id": 10,
+      "name": "Merab Dvalishvili",
+      "weight_class": "Bantamweight",
+      "wins": 18,
+      "losses": 4,
+      "country": "Georgia"
+    }
+  ],
+  "weightclasses": [
+    {
+      "id": 1,
+      "name": "Heavyweight",
+      "max_weight_lbs": 265
+    },
+    {
+      "id": 2,
+      "name": "Light Heavyweight",
+      "max_weight_lbs": 205
+    },
+    {
+      "id": 3,
+      "name": "Middleweight",
+      "max_weight_lbs": 185
+    }
+  ]
+}
